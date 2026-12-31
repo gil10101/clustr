@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/gil10101/clustr/releases/latest/download/Clustr.dmg"><b>Download for Mac</b></a>
+  <a href="https://github.com/gil10101/clustr/releases/latest/download/Clustr.dmg"><b>Download for Mac</b></a> &nbsp;·&nbsp; <a href="https://www.sokin.app/">Website</a>
 </p>
 
 Or paste this in Terminal:
@@ -69,4 +69,4 @@ You need a Mac with Apple silicon, macOS 13 or later, git, and at least one of t
 
 **With the command:** it puts Clustr in Applications, and it opens without that step.
 
-To update, download it again or run the command again. Clustr keeps your projects and settings.
+Clustr downloads a new version by itself and tells you in its sidebar. One click restarts into it. Agents in a terminal keep running, and Clustr keeps your projects and settings.
